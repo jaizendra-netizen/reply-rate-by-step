@@ -1,0 +1,10 @@
+{
+  "name": "reply-rate-by-step",
+  "description": "Go library, CLI and container image: reply rate of each sequence step with a 95 percent Wilson range, from a CSV, MIT",
+  "sidebar": [
+    {
+      "title": "Overview",
+      "href": "/"
+    }
+  ]
+}
